@@ -1,0 +1,34 @@
+{
+    "total_tx_packets": "24031",
+    "total_rx_packets": "24027",
+    "total_dropped_packets": "0",
+    "total_gw_packets": "0",
+    "total_learning_packets": "0",
+    "total_invalidation_packets": "0",
+    "total_misdelivered_packets": "1",
+    "last_misdelivered_packet": "+0us",
+    "switch_to_processed_packets": "",
+    "switch_to_processed_bytes": "",
+    "switch_to_hits": "",
+    "switch_to_first_hits": "",
+    "avg_fpl": "0.000000",
+    "avg_fct": "59997500001.000000",
+    "avg_packet_latency": "0.000000",
+    "avg_packet_hops": "0.000000",
+    "tenant_to_cache_hits": {
+        "1": "0",
+        "0": "0"
+    },
+    "tenant_to_cache_lookups": {
+        "1": "0",
+        "0": "0"
+    },
+    "tenant_to_hit_rate": {
+        "1": "0.000000",
+        "0": "0.000000"
+    },
+    "tenant_to_avg_fct": {
+        "1": "59997500001.000000",
+        "0": "0.000000"
+    }
+}

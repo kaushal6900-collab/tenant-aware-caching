@@ -1,0 +1,8 @@
+ns3/build/
+ns3/cmake-cache/
+*.o
+*.so
+*.a
+*.pyc
+__pycache__/
+.DS_Store
