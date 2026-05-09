@@ -6,3 +6,9 @@ ns3/cmake-cache/
 *.pyc
 __pycache__/
 .DS_Store
+
+# Large datasets
+copy/ns3/scratch/switchv2p/datasets/alibaba.csv
+copy/ns3/scratch/switchv2p/datasets/microburst.csv
+switchv2p/datasets/alibaba.csv
+switchv2p/datasets/microburst.csv
